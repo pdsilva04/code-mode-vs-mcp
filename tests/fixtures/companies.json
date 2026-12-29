@@ -1,0 +1,40 @@
+{
+  "companies": [
+    {
+      "company_number": "99000001",
+      "company_name": "SAMPLE FOOD WHOLESALE LIMITED",
+      "eligibility": "eligible",
+      "turnover": 55232369
+    },
+    {
+      "company_number": "SC990002",
+      "company_name": "SAMPLE SEAFOOD LIMITED",
+      "eligibility": "eligible",
+      "turnover": 75806030
+    },
+    {
+      "company_number": "99000003",
+      "company_name": "SAMPLE EQUIPMENT LIMITED",
+      "eligibility": "eligible",
+      "turnover": 15325171
+    },
+    {
+      "company_number": "99000004",
+      "company_name": "SAMPLE ENGINEERING LIMITED",
+      "eligibility": "eligible",
+      "turnover": 38513109
+    },
+    {
+      "company_number": "99000005",
+      "company_name": "SAMPLE CONTRACTS LTD",
+      "eligibility": "eligible",
+      "turnover": 27146423
+    },
+    {
+      "company_number": "99000006",
+      "company_name": "SAMPLE BUILDING LIMITED",
+      "eligibility": "eligible",
+      "turnover": 13993644
+    }
+  ]
+}

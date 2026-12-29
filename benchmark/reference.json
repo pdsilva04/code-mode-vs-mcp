@@ -1,0 +1,443 @@
+{
+  "reference_date": "2026-12-28",
+  "companies": {
+    "99000001": {
+      "q1": {
+        "status": "active",
+        "incorporated": "1994-02-17",
+        "sic_codes": [
+          "46380"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 2",
+          "Person 3",
+          "Person 1"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": [
+          "Person 2"
+        ]
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2025-03-29",
+            "turnover": 55232369,
+            "cash": 1927888,
+            "employees": 21
+          },
+          {
+            "period_end": "2024-03-30",
+            "turnover": 56117455,
+            "cash": 1183180,
+            "employees": 21
+          },
+          {
+            "period_end": "2023-04-01",
+            "turnover": 57369215,
+            "cash": 156175,
+            "employees": 21
+          },
+          {
+            "period_end": "2022-04-02",
+            "turnover": 58990014,
+            "cash": 324580,
+            "employees": 22
+          }
+        ],
+        "outstanding_charges": [
+          "2012-04-30",
+          "2005-08-01"
+        ]
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": -10.07,
+        "bank_rate": 4
+      }
+    },
+    "99000003": {
+      "q1": {
+        "status": "active",
+        "incorporated": "1993-03-19",
+        "sic_codes": [
+          "25620",
+          "32990",
+          "46690"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 16",
+          "Person 15"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": [
+          "SAMPLE HOLDING COMPANY 1 LIMITED"
+        ]
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2025-09-30",
+            "turnover": 15325171,
+            "cash": 545189,
+            "employees": 43
+          },
+          {
+            "period_end": "2024-09-30",
+            "turnover": 15597286,
+            "cash": 698743,
+            "employees": 47
+          },
+          {
+            "period_end": "2023-09-30",
+            "turnover": 14986440,
+            "cash": 436236,
+            "employees": 56
+          },
+          {
+            "period_end": "2022-09-30",
+            "turnover": 17641465,
+            "cash": 580423,
+            "employees": 65
+          }
+        ],
+        "outstanding_charges": [
+          "2017-12-15"
+        ]
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": -8.31,
+        "bank_rate": 4
+      }
+    },
+    "99000004": {
+      "q1": {
+        "status": "active",
+        "incorporated": "1982-10-21",
+        "sic_codes": [
+          "25620"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 28",
+          "Person 29"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": [
+          "Person 28"
+        ]
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2025-03-31",
+            "turnover": 38513109,
+            "cash": 14537118,
+            "employees": 309
+          },
+          {
+            "period_end": "2024-03-31",
+            "turnover": 39799517,
+            "cash": 3861452,
+            "employees": 295
+          },
+          {
+            "period_end": "2023-03-31",
+            "turnover": 18741006,
+            "cash": 1721464,
+            "employees": 152
+          },
+          {
+            "period_end": "2022-03-31",
+            "turnover": 23009095,
+            "cash": 3693233,
+            "employees": 280
+          }
+        ],
+        "outstanding_charges": []
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": -8.31,
+        "bank_rate": 4
+      }
+    },
+    "99000005": {
+      "q1": {
+        "status": "active",
+        "incorporated": "2002-02-19",
+        "sic_codes": [
+          "41201",
+          "43910"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 32",
+          "Person 33",
+          "Person 34",
+          "Person 35"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": [
+          "SAMPLE HOLDING COMPANY 2 LIMITED"
+        ]
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2026-03-31",
+            "turnover": 27146423,
+            "cash": 802785,
+            "employees": 44
+          },
+          {
+            "period_end": "2025-03-31",
+            "turnover": 23088314,
+            "cash": 470520,
+            "employees": 34
+          },
+          {
+            "period_end": "2024-03-31",
+            "turnover": 26898848,
+            "cash": 1158648,
+            "employees": 31
+          },
+          {
+            "period_end": "2023-03-31",
+            "turnover": 24050802,
+            "cash": 872896,
+            "employees": 27
+          }
+        ],
+        "outstanding_charges": [
+          "2022-03-10",
+          "2012-01-31",
+          "2012-01-31",
+          "2012-01-17",
+          "2011-01-20",
+          "2010-09-24",
+          "2008-10-07",
+          "2007-11-13",
+          "2005-02-25",
+          "2002-12-18",
+          "2002-11-20"
+        ]
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": 7.38,
+        "bank_rate": 4
+      }
+    },
+    "99000006": {
+      "q1": {
+        "status": "active",
+        "incorporated": "2011-09-14",
+        "sic_codes": [
+          "41201",
+          "41202",
+          "43390"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 38",
+          "Person 39",
+          "Person 40",
+          "Person 41"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": [
+          "Person 39"
+        ]
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2025-10-31",
+            "turnover": 13993644,
+            "cash": 893734,
+            "employees": 90
+          },
+          {
+            "period_end": "2024-10-31",
+            "turnover": 20062283,
+            "cash": 371439,
+            "employees": 92
+          },
+          {
+            "period_end": "2023-10-31",
+            "turnover": 18489021,
+            "cash": 609639,
+            "employees": 90
+          },
+          {
+            "period_end": "2022-10-31",
+            "turnover": 13756604,
+            "cash": 1099160,
+            "employees": 87
+          }
+        ],
+        "outstanding_charges": [
+          "2019-03-27",
+          "2019-03-27"
+        ]
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": 7.38,
+        "bank_rate": 4
+      }
+    },
+    "SC990002": {
+      "q1": {
+        "status": "active",
+        "incorporated": "1992-06-12",
+        "sic_codes": [
+          "46380"
+        ]
+      },
+      "q2": {
+        "current_directors": [
+          "Person 10",
+          "Person 11",
+          "Person 12"
+        ],
+        "directors_appointed": [],
+        "directors_resigned": [],
+        "significant_control": []
+      },
+      "q3": {
+        "periods": [
+          {
+            "period_end": "2025-12-28",
+            "turnover": 75806030,
+            "cash": 1644516,
+            "employees": 249
+          },
+          {
+            "period_end": "2024-12-28",
+            "turnover": 70622715,
+            "cash": 832211,
+            "employees": 238
+          },
+          {
+            "period_end": "2023-12-28",
+            "turnover": 76043420,
+            "cash": 915013,
+            "employees": 191
+          }
+        ],
+        "outstanding_charges": [
+          "2024-08-02",
+          "2024-08-01",
+          "2019-07-02",
+          "2018-02-15",
+          "2016-05-04",
+          "2016-05-04",
+          "2015-06-11",
+          "2015-01-07",
+          "2014-11-18"
+        ]
+      },
+      "q4": {
+        "start_month": "2021-10",
+        "end_month": "2026-10",
+        "output_change_percent": -10.07,
+        "bank_rate": 4
+      }
+    }
+  },
+  "x1": {
+    "companies": [
+      {
+        "company_number": "99000001",
+        "earliest_margin_percent": 6.6,
+        "latest_margin_percent": 0.07
+      },
+      {
+        "company_number": "SC990002",
+        "earliest_margin_percent": 2.06,
+        "latest_margin_percent": 4.77
+      },
+      {
+        "company_number": "99000003",
+        "earliest_margin_percent": -7.29,
+        "latest_margin_percent": 5.78
+      },
+      {
+        "company_number": "99000004",
+        "earliest_margin_percent": 6.12,
+        "latest_margin_percent": 22.69
+      },
+      {
+        "company_number": "99000005",
+        "earliest_margin_percent": 5.17,
+        "latest_margin_percent": 0.33
+      },
+      {
+        "company_number": "99000006",
+        "earliest_margin_percent": 3.87,
+        "latest_margin_percent": 2.54
+      }
+    ],
+    "largest_fall": "99000001"
+  },
+  "x2": {
+    "companies": [
+      {
+        "company_number": "99000001",
+        "current_directors": 3,
+        "open_charges": 2,
+        "latest_cash": 1927888
+      },
+      {
+        "company_number": "SC990002",
+        "current_directors": 3,
+        "open_charges": 9,
+        "latest_cash": 1644516
+      },
+      {
+        "company_number": "99000003",
+        "current_directors": 2,
+        "open_charges": 1,
+        "latest_cash": 545189
+      },
+      {
+        "company_number": "99000004",
+        "current_directors": 2,
+        "open_charges": 0,
+        "latest_cash": 14537118
+      },
+      {
+        "company_number": "99000005",
+        "current_directors": 4,
+        "open_charges": 11,
+        "latest_cash": 802785
+      },
+      {
+        "company_number": "99000006",
+        "current_directors": 4,
+        "open_charges": 2,
+        "latest_cash": 893734
+      }
+    ]
+  }
+}

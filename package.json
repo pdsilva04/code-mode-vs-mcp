@@ -1,0 +1,37 @@
+{
+  "name": "code-mode-vs-mcp",
+  "version": "0.1.0",
+  "description": "A measured comparison of Cloudflare Code Mode and standard MCP on the same tools, questions and models",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local --ip 127.0.0.1 --port 8788",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build:reference": "node benchmark/build-reference.mjs",
+    "benchmark": "node benchmark/run-comparison.mjs",
+    "check:truncation": "node benchmark/check-truncation.mjs",
+    "report": "node benchmark/write-report.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/codemode": "0.5.11",
+    "@modelcontextprotocol/client": "2.6.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/server": "2.6.0",
+    "agents": "0.38.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "0.23.0",
+    "@cloudflare/workers-types": "5.20261223.1",
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12",
+    "wrangler": "4.177.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pdsilva04/code-mode-vs-mcp.git"
+  }
+}
